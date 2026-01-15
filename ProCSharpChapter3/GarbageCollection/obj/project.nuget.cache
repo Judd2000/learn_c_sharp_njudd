@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ziuLk/bTIsI=",
+  "success": true,
+  "projectFilePath": "/Volumes/External SSD/LearnC#/ProCSharpChapter3/GarbageCollection/GarbageCollection.csproj",
+  "expectedPackageFiles": [
+    "/Users/nathanieljudd/.nuget/packages/runtime.osx-arm64.microsoft.netcore.ildasm/10.0.1/runtime.osx-arm64.microsoft.netcore.ildasm.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

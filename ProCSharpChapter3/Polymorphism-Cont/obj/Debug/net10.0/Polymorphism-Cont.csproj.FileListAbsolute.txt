@@ -1,0 +1,14 @@
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/Polymorphism-Cont/bin/Debug/net10.0/Polymorphism-Cont
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/Polymorphism-Cont/bin/Debug/net10.0/Polymorphism-Cont.deps.json
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/Polymorphism-Cont/bin/Debug/net10.0/Polymorphism-Cont.runtimeconfig.json
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/Polymorphism-Cont/bin/Debug/net10.0/Polymorphism-Cont.dll
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/Polymorphism-Cont/bin/Debug/net10.0/Polymorphism-Cont.pdb
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/Polymorphism-Cont/obj/Debug/net10.0/Polymorphism-Cont.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/Polymorphism-Cont/obj/Debug/net10.0/Polymorphism-Cont.AssemblyInfoInputs.cache
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/Polymorphism-Cont/obj/Debug/net10.0/Polymorphism-Cont.AssemblyInfo.cs
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/Polymorphism-Cont/obj/Debug/net10.0/Polymorphism-Cont.csproj.CoreCompileInputs.cache
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/Polymorphism-Cont/obj/Debug/net10.0/Polymorphism-Cont.dll
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/Polymorphism-Cont/obj/Debug/net10.0/refint/Polymorphism-Cont.dll
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/Polymorphism-Cont/obj/Debug/net10.0/Polymorphism-Cont.pdb
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/Polymorphism-Cont/obj/Debug/net10.0/Polymorphism-Cont.genruntimeconfig.cache
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/Polymorphism-Cont/obj/Debug/net10.0/ref/Polymorphism-Cont.dll

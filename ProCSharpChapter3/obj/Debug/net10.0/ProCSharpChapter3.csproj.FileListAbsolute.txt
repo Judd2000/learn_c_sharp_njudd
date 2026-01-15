@@ -1,0 +1,14 @@
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/bin/Debug/net10.0/ProCSharpChapter3
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/bin/Debug/net10.0/ProCSharpChapter3.deps.json
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/bin/Debug/net10.0/ProCSharpChapter3.runtimeconfig.json
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/bin/Debug/net10.0/ProCSharpChapter3.dll
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/bin/Debug/net10.0/ProCSharpChapter3.pdb
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/obj/Debug/net10.0/ProCSharpChapter3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/obj/Debug/net10.0/ProCSharpChapter3.AssemblyInfoInputs.cache
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/obj/Debug/net10.0/ProCSharpChapter3.AssemblyInfo.cs
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/obj/Debug/net10.0/ProCSharpChapter3.csproj.CoreCompileInputs.cache
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/obj/Debug/net10.0/ProCSharpChapter3.dll
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/obj/Debug/net10.0/refint/ProCSharpChapter3.dll
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/obj/Debug/net10.0/ProCSharpChapter3.pdb
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/obj/Debug/net10.0/ProCSharpChapter3.genruntimeconfig.cache
+/Users/nathanieljudd/LearnC#/ProCSharpChapter3/obj/Debug/net10.0/ref/ProCSharpChapter3.dll

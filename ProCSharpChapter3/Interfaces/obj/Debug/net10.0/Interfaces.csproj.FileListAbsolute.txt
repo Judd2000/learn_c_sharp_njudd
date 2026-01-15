@@ -1,0 +1,14 @@
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/Interfaces/bin/Debug/net10.0/Interfaces
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/Interfaces/bin/Debug/net10.0/Interfaces.deps.json
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/Interfaces/bin/Debug/net10.0/Interfaces.runtimeconfig.json
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/Interfaces/bin/Debug/net10.0/Interfaces.dll
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/Interfaces/bin/Debug/net10.0/Interfaces.pdb
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/Interfaces/obj/Debug/net10.0/Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/Interfaces/obj/Debug/net10.0/Interfaces.AssemblyInfoInputs.cache
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/Interfaces/obj/Debug/net10.0/Interfaces.AssemblyInfo.cs
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/Interfaces/obj/Debug/net10.0/Interfaces.csproj.CoreCompileInputs.cache
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/Interfaces/obj/Debug/net10.0/Interfaces.dll
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/Interfaces/obj/Debug/net10.0/refint/Interfaces.dll
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/Interfaces/obj/Debug/net10.0/Interfaces.pdb
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/Interfaces/obj/Debug/net10.0/Interfaces.genruntimeconfig.cache
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/Interfaces/obj/Debug/net10.0/ref/Interfaces.dll

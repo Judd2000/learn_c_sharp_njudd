@@ -1,0 +1,16 @@
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/GarbageCollection/bin/Debug/net10.0/GarbageCollection
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/GarbageCollection/bin/Debug/net10.0/GarbageCollection.deps.json
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/GarbageCollection/bin/Debug/net10.0/GarbageCollection.runtimeconfig.json
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/GarbageCollection/bin/Debug/net10.0/GarbageCollection.dll
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/GarbageCollection/bin/Debug/net10.0/GarbageCollection.pdb
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/GarbageCollection/obj/Debug/net10.0/GarbageCollection.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/GarbageCollection/obj/Debug/net10.0/GarbageCollection.AssemblyInfoInputs.cache
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/GarbageCollection/obj/Debug/net10.0/GarbageCollection.AssemblyInfo.cs
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/GarbageCollection/obj/Debug/net10.0/GarbageCollection.csproj.CoreCompileInputs.cache
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/GarbageCollection/obj/Debug/net10.0/GarbageCollection.dll
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/GarbageCollection/obj/Debug/net10.0/refint/GarbageCollection.dll
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/GarbageCollection/obj/Debug/net10.0/GarbageCollection.pdb
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/GarbageCollection/obj/Debug/net10.0/GarbageCollection.genruntimeconfig.cache
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/GarbageCollection/obj/Debug/net10.0/ref/GarbageCollection.dll
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/GarbageCollection/bin/Debug/net10.0/runtimes/osx-arm64/native/ildasm
+/Volumes/External SSD/LearnC#/ProCSharpChapter3/GarbageCollection/obj/Debug/net10.0/GarbageC.9A4B4D43.Up2Date

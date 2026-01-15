@@ -1,0 +1,42 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "GarbageCollection/1.0.0": {
+        "dependencies": {
+          "runtime.osx-arm64.Microsoft.NETCore.ILDAsm": "10.0.1"
+        },
+        "runtime": {
+          "GarbageCollection.dll": {}
+        }
+      },
+      "runtime.osx-arm64.Microsoft.NETCore.ILDAsm/10.0.1": {
+        "runtimeTargets": {
+          "runtimes/osx-arm64/native/ildasm": {
+            "rid": "osx-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GarbageCollection/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "runtime.osx-arm64.Microsoft.NETCore.ILDAsm/10.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tunT8JumOI5OeQ1qSrBlKYllKLBZEkhfue7MNhIz1ccBOnK497Dmm+srGM8OF7wpfGNaD9KWb5SBxh1TCFXKqw==",
+      "path": "runtime.osx-arm64.microsoft.netcore.ildasm/10.0.1",
+      "hashPath": "runtime.osx-arm64.microsoft.netcore.ildasm.10.0.1.nupkg.sha512"
+    }
+  }
+}

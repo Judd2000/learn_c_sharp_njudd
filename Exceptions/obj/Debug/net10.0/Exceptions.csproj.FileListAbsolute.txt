@@ -1,0 +1,14 @@
+/Volumes/External SSD/LearnC#/Exceptions/bin/Debug/net10.0/Exceptions
+/Volumes/External SSD/LearnC#/Exceptions/bin/Debug/net10.0/Exceptions.deps.json
+/Volumes/External SSD/LearnC#/Exceptions/bin/Debug/net10.0/Exceptions.runtimeconfig.json
+/Volumes/External SSD/LearnC#/Exceptions/bin/Debug/net10.0/Exceptions.dll
+/Volumes/External SSD/LearnC#/Exceptions/bin/Debug/net10.0/Exceptions.pdb
+/Volumes/External SSD/LearnC#/Exceptions/obj/Debug/net10.0/Exceptions.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/External SSD/LearnC#/Exceptions/obj/Debug/net10.0/Exceptions.AssemblyInfoInputs.cache
+/Volumes/External SSD/LearnC#/Exceptions/obj/Debug/net10.0/Exceptions.AssemblyInfo.cs
+/Volumes/External SSD/LearnC#/Exceptions/obj/Debug/net10.0/Exceptions.csproj.CoreCompileInputs.cache
+/Volumes/External SSD/LearnC#/Exceptions/obj/Debug/net10.0/Exceptions.dll
+/Volumes/External SSD/LearnC#/Exceptions/obj/Debug/net10.0/refint/Exceptions.dll
+/Volumes/External SSD/LearnC#/Exceptions/obj/Debug/net10.0/Exceptions.pdb
+/Volumes/External SSD/LearnC#/Exceptions/obj/Debug/net10.0/Exceptions.genruntimeconfig.cache
+/Volumes/External SSD/LearnC#/Exceptions/obj/Debug/net10.0/ref/Exceptions.dll
